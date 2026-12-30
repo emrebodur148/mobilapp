@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Oxford 3000</title>
+  <meta name="theme-color" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Oxford 3000">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">Oxford 3000</div>
+    <div class="progress" id="progressText"></div>
+    <button class="icon-btn" id="openSettings" aria-label="Ayarlar">&#9881;</button>
+  </header>
+
+  <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+
+  <main id="quiz">
+    <div class="session">
+      <span>Doğru: <b id="sCorrect">0</b></span>
+      <span>Yanlış: <b id="sWrong">0</b></span>
+      <span>Seri: <b id="sStreak">0</b></span>
+    </div>
+
+    <section class="card" id="card">
+      <div class="hint" id="hint"></div>
+      <div class="prompt" id="prompt"></div>
+      <button class="speak" id="speak" aria-label="Seslendir">&#128266;</button>
+      <div class="reveal" id="reveal" hidden></div>
+    </section>
+
+    <div id="options" class="options"></div>
+
+    <form id="typeForm" class="type-form" hidden autocomplete="off">
+      <input id="typeInput" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="İngilizcesini yaz...">
+      <button type="submit" class="primary">Kontrol et</button>
+    </form>
+
+    <div id="flashBtns" class="flash-btns" hidden>
+      <button class="bad" id="flashNo">Bilmiyorum</button>
+      <button class="good" id="flashYes">Biliyorum</button>
+    </div>
+
+    <button class="primary next" id="nextBtn" hidden>Sonraki &rarr;</button>
+  </main>
+
+  <div class="sheet-bg" id="sheetBg" hidden></div>
+  <section class="sheet" id="sheet" hidden>
+    <div class="sheet-head">
+      <h2>Ayarlar</h2>
+      <button class="icon-btn" id="closeSettings" aria-label="Kapat">&#10005;</button>
+    </div>
+
+    <label>Soru türü
+      <select id="modeSel">
+        <option value="en-tr">İngilizce &rarr; Türkçe (şıklı)</option>
+        <option value="tr-en">Türkçe &rarr; İngilizce (şıklı)</option>
+        <option value="yaz">Türkçe &rarr; İngilizce (yazarak)</option>
+        <option value="kart">Kelime kartları</option>
+      </select>
+    </label>
+
+    <label>Kelime grubu
+      <select id="setSel"></select>
+    </label>
+
+    <label class="row">
+      <input type="checkbox" id="speakAuto"> İngilizce kelimeyi otomatik seslendir
+    </label>
+
+    <div class="stats" id="stats"></div>
+
+    <button class="danger" id="resetBtn">İlerlemeyi sıfırla</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

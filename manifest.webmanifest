@@ -1,0 +1,16 @@
+{
+  "name": "Oxford 3000 Kelime",
+  "short_name": "Oxford 3000",
+  "description": "Oxford 3000 İngilizce-Türkçe kelime çalışma uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb",
+  "lang": "tr",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
